@@ -21,3 +21,7 @@ Data is stored in output.json file.
 - BeautifulSoup
 - Requests
 - YouTube Transcript API
+
+- ## Error Handling
+- Handles HTTP 403 errors (e.g., PubMed)
+- Uses fallback values when data is unavailable
